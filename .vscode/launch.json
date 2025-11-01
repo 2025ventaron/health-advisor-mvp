@@ -1,0 +1,37 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Dart: Run all Tests",
+            "type": "dart",
+            "request": "launch",
+            "program": "./test/"
+        },
+        {
+            "name": "Dart: Debug Current File",
+            "type": "dart",
+            "request": "launch",
+            "program": "${file}"
+        },
+        {
+            "name": "Python Debugger: Current File",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal",
+            "args": [
+                "--user-id",
+                "12345",
+                "--mode=test"
+            ],
+            "env": {
+                "API_KEY": "your-secret-api-key-here",
+                "DATABASE_URL": "postgresql://user:password@host:port/database",
+                "LOG_LEVEL": "DEBUG"
+            }
+        }
+    ]
+}
